@@ -64,3 +64,5 @@ But we are approaching a point where developers will have to ask themselves a di
 **Are we building this system for someone to use, or something to use?**
 
 And the answer to that might change quite a lot about how we build software in the coming years.
+
+— _Nikhil Gautam_
